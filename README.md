@@ -71,8 +71,7 @@ cp .env.example .env
 *   `BACKEND_URL` — адрес API для фронтенда (по умолчанию `http://backend:8081`).
 
 
-## 🚀 Быстрый старт (Инструкция по запуску)
-
+## 🚀 Быстрый старт
 ### 1. Клонируйте репозиторий
 ```bash
 git clone https://github.com/your-username/vllm-local-chat.git
